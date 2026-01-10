@@ -1,5 +1,5 @@
 import { BreakingBadApp } from "./breaking-bad/breakingBadApp";
-import { elementName } from "./constants/global";
+import { mainElementName, quoteBtnName } from "./constants/global";
 import javascriptLogo from "./javascript.svg";
 import "./style.css";
 import viteLogo from "/vite.svg";
@@ -13,9 +13,12 @@ document.querySelector("#app").innerHTML = /* html */ `
       <img src="${javascriptLogo}" class="logo vanilla" alt="JavaScript logo" />
     </a>
     <h1 id="app-title">Breaking Bad</h1>
-    <div class="card">
+    <div class="${mainElementName}">
+    </div>
+    <div class="btn-container">
+      <button id="${quoteBtnName}" type="button">Get quote</button>
     </div>
   </div>
 `;
 
-BreakingBadApp(elementName);
+BreakingBadApp();

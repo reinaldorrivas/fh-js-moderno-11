@@ -55,7 +55,8 @@ h1 {
   filter: drop-shadow(0 0 2em #f7df1eaa);
 }
 
-.card {
+.card,
+.btn-container {
   padding: 2em;
 }
 
